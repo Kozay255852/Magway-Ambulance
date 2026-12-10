@@ -1,5 +1,3 @@
-const CACHE = 'rmk-v2';
-const SHELL = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 const CACHE = 'rmk-v3';
 const SHELL = ['./', './index.html', './staff.html', './manifest.webmanifest', './manifest-staff.webmanifest', './icon-192.png', './icon-512.png'];
 const LIBS = [
